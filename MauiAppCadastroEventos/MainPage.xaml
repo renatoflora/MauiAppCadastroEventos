@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppCadastroEventos.MainPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+            <Label Text="Cadastro de Evento"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold"
+                   FontSize="Large" />
+
+            <Label Text="Nome do Evento" />
+            <Entry x:Name="NomeEntry" Placeholder="Digite o nome do evento" />
+
+            <Label Text="Data de Início" />
+            <DatePicker x:Name="DataInicioPicker" />
+
+            <Label Text="Data de Término" />
+            <DatePicker x:Name="DataTerminoPicker" />
+
+            <Label Text="Número de Participantes" />
+            <Entry x:Name="ParticipantesEntry" Placeholder="Digite o número de participantes" Keyboard="Numeric" />
+
+            <Label Text="Local do Evento" />
+            <Entry x:Name="LocalEntry" Placeholder="Digite o local do evento" />
+
+            <Label Text="Custo por Participante" />
+            <Entry x:Name="CustoEntry" Placeholder="Digite o custo por participante" Keyboard="Numeric" />
+
+            <Button Text="Cadastrar Evento" Clicked="OnCadastrarClicked" />
+            <Button Text="Sobre" Clicked="OnSobreClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+
